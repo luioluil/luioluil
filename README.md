@@ -1,5 +1,9 @@
 # Hi, I'm Nattawat Aumyat 👋
-University student from Thailand · นักศึกษามหาวิทยาลัยจากประเทศไทย
+**นัธทวัฒน์ อุ้มญาติ**
+
+🎓 Computer Engineering and Artificial Intelligence, Faculty of Engineering and Technology, Panyapiwat Institute of Management (PIM)
+🎓 สาขาวิชาวิศวกรรมคอมพิวเตอร์และปัญญาประดิษฐ์ คณะวิศวกรรมศาสตร์และเทคโนโลยี สถาบันการจัดการปัญญาภิวัฒน์
+
 Founder of **[BiGNUT STUDIO](https://github.com/bignut-studio)**, an independent game studio.
 
 ## 🐟 Hardware & IoT / ระบบตู้ปลาอัจฉริยะ
